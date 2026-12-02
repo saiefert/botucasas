@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T19:17:17-03:00",
+  "atualizado_em": "2026-12-02T19:23:02-03:00",
   "fonte": "Grokbot",
   "cidade": "Botucatu e região - SP",
   "observacao": "Lista atual da busca de aluguel em Botucatu e cidades a até 50 km por estrada (São Manuel ~25 km, Pardinho ~28 km, Itatinga ~37 km, Pratânia ~37 km, Areiópolis ~37 km, Bofete ~44 km). Critérios: até R$ 3.500 (comentar acima de R$ 3.000), 2 quartos + edícula ou 3 quartos, terreno 200 m²+, quintal (leniente), garagem (senão 'confirmar garagem'), 2+ banheiros, térrea preferida, sobrado só com quarto no térreo, chácara residencial ok. Sem a região da Mina. Avaré (~76 km), Lençóis Paulista (~54 km) e Anhembi (~51 km) ficam fora do raio. Fora de Botucatu, o anúncio traz cidade e distância. O link principal é o do site da imobiliária, quando existe.",
@@ -120,14 +120,14 @@
         "São Manuel (~25 km)"
       ],
       "fotos": [
-        "https://media.imobzi.com/n-pdXWNiILZQJ-5HcB1ZmSzVzOcP3pvnD1umwc6meAnkwQnqvNVUVQypGygJHS_1C9Q6t7tAfh1fNxMdm9a0JyragdZiJT3CJ25KrbQ0XEOc9HpOH9td4VQ",
-        "https://media.imobzi.com/hN5vViOVOTJLyUZ4m0eh50a5fZGOFXSjtwIbNy1Nc3Xb0OpK4C6-maSO3P50rxH5wpEVbiwGmabAvi7dufouZBAQREcjHws7tyARmniVpYlGDtQHKHdOOkIY",
-        "https://media.imobzi.com/C9YJI8EBV3_4tOYxjL0i9hm54cCiDhVHepj6Dlt-tNjXLgFkUnP_hHlGMy0mpFS5AxHjdZDZwDy9oxu5346yNyy9nrmCBUkKX-H1u51LPJZ76VjLJc0wHdQ",
-        "https://media.imobzi.com/b07AM73EdE6XQEdrsJgObFGmWifYb-vw2Ed81oqFgX3WBYOvut8XybkZNYHHxIufRGuzZtrp1sA43HrHDI5_Prfv5mtBOK-J75yn7m8lVOJJlBUQ2ZzAzA",
-        "https://media.imobzi.com/Z4bb7mUUd5rfy3avaSCRDa0KYF_W3RE2okS-bADIjSTBSBUtK7IRR4dM-DAudlavCmfCD4w2LDRwjAMExc-XXFtJOEPgKCobHwJ0VoF_TasYIY0Zn3YMwFiF",
-        "https://media.imobzi.com/kcqthogNAyg_JdMs4B3MR7gdzYQSqwdlBzdgTlj8aiald8k4tuAunZDk3DtSaQVpG1JsYj1U1VhBl1Bzgfn8kWRhol_5IYQn1AOBae5b1dpQQUZcMyEU0Gg",
-        "https://media.imobzi.com/x2R-2X9nkqfGQotJevlI65otsCyRu7cAGVEsYE2oGeyfvYuQuQgrOeIlCgOywvR0E6cNPumWTBZBi843iWjF4panx7wkl3P7svC0Ec0nJn2eKAaS7LMQxjpF",
-        "https://media.imobzi.com/CshnpmAeO4uOuNI8TED8MbpJBnczGOsjprX8aLWzyCMACnjiJBtm09ktXeRqqPoEK4kdLF7tWriACoFklrmKEy7EzBJfkoECdG9Dq_YYXUKpK5RrFRJ7OkAY"
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/01.jpg",
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/02.jpg",
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/03.jpg",
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/04.jpg",
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/05.jpg",
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/06.jpg",
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/07.jpg",
+        "assets/fotos/eliezer-scudeletti--sao-manuel-casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas/08.jpg"
       ],
       "link": "https://www.imobiliariasaomanuel.com.br/imovel/casa-terrea-2-quartos-cohab-i-sao-manuel-3-vagas-code-621",
       "portal": "Imobiliária Eliezer Scudeletti (Imobiliária São Manuel)",
@@ -1603,47 +1603,6 @@
       "link": "https://www.facebook.com/marketplace/item/1777699916856660/",
       "portal": "Mara Ferreira (Marketplace)",
       "encontrado_em": "2026-11-28"
-    },
-    {
-      "id": "alves-araujo-negocios-imobiliarios-casa-vila-maria-botucatu-sp-3-quartos-108",
-      "titulo": "Casa térrea 3 quartos — Vila Maria",
-      "finalidade": "aluguel",
-      "tipo": "Casa térrea",
-      "preco": 3000,
-      "condominio": null,
-      "iptu": null,
-      "bairro": "Vila Maria",
-      "cidade": "Botucatu",
-      "lat": -22.8775,
-      "lng": -48.4388,
-      "quartos": 3,
-      "suites": 1,
-      "banheiros": 3,
-      "vagas": 3,
-      "area_m2": 250,
-      "terreno_m2": 250,
-      "quintal": true,
-      "chacara": false,
-      "nova": true,
-      "destaque": false,
-      "reservada": false,
-      "descricao": "NOVA 02/12 19h: 3 dormitórios (1 suíte), 3 banheiros, 3 vagas, 250 m² totais, R$3.000 + IPTU R$100. Dados vindos do anúncio indexado; a página só carrega por JavaScript e a listagem do site não pôde ser paginada: CONFIRMAR SE AINDA ESTÁ DISPONÍVEL, térrea, quintal, portão e animais.",
-      "nota_grokbot": "Classificação da busca: a confirmar. NOVA 02/12 19h: 3 dormitórios (1 suíte), 3 banheiros, 3 vagas, 250 m² totais, R$3.000 + IPTU R$100. Dados vindos do anúncio indexado; a página só carrega por JavaScript e a listagem do site não pôde ser paginada: CONFIRMAR SE AINDA ESTÁ DISPONÍVEL, térrea, quintal, portão e animais.",
-      "tags": [
-        "Térrea"
-      ],
-      "fotos": [
-        "https://cdn.loftsites.com.br/images/d72bfd7c-8518-4803-99d5-95578b40577f/w768.webp",
-        "https://cdn.loftsites.com.br/images/bcdd0d85-aef7-485e-8d47-79858dfc6a13/w768.webp",
-        "https://cdn.loftsites.com.br/images/86662d97-d690-4902-8ef9-13565ffa50a9/128x128.webp",
-        "https://cdn.loftsites.com.br/images/d72bfd7c-8518-4803-99d5-95578b40577f/w360.webp",
-        "https://cdn.loftsites.com.br/images/d72bfd7c-8518-4803-99d5-95578b40577f/w460.webp",
-        "https://cdn.loftsites.com.br/images/bcdd0d85-aef7-485e-8d47-79858dfc6a13/w360.webp",
-        "https://cdn.loftsites.com.br/images/bcdd0d85-aef7-485e-8d47-79858dfc6a13/w460.webp"
-      ],
-      "link": "https://alvesaraujonegociosimob.com.br/imovel/casa-vila-maria-botucatu-sp-3-quartos-108",
-      "portal": "Alves Araújo Negócios Imobiliários",
-      "encontrado_em": "2026-12-02"
     },
     {
       "id": "habites-4971",
