@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T19:22:11-03:00",
+  "atualizado_em": "2026-12-02T13:17:33-03:00",
   "fonte": "Grokbot",
   "cidade": "Botucatu e região - SP",
   "observacao": "Lista atual da busca de aluguel em Botucatu e cidades a até 50 km por estrada (São Manuel ~25 km, Pardinho ~28 km, Itatinga ~37 km, Pratânia ~37 km, Areiópolis ~37 km, Bofete ~44 km). Critérios: até R$ 3.500 (comentar acima de R$ 3.000), 2 quartos + edícula ou 3 quartos, terreno 200 m²+, quintal (leniente), garagem (senão 'confirmar garagem'), 2+ banheiros, térrea preferida, sobrado só com quarto no térreo, chácara residencial ok. Sem a região da Mina. Avaré (~76 km), Lençóis Paulista (~54 km) e Anhembi (~51 km) ficam fora do raio. Fora de Botucatu, o anúncio traz cidade e distância. O link principal é o do site da imobiliária, quando existe.",
@@ -2319,7 +2319,7 @@
       "terreno_m2": null,
       "quintal": true,
       "chacara": false,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "reservada": false,
       "descricao": "1/12 19h (Ref. 2334): 200 m² construídos, quintal, portão eletrônico, cerca elétrica, edícula com churrasqueira/área gourmet; terreno total não informado. Valor no teto (R$ 3.500).",
@@ -2329,7 +2329,11 @@
         "Sobrado",
         "Quarto no térreo"
       ],
-      "fotos": [],
+      "fotos": [
+        "assets/fotos/garcia-padovan-casa-para-locacao-no-bairro-dona-nicota-em-botuc/01.jpg",
+        "assets/fotos/garcia-padovan-casa-para-locacao-no-bairro-dona-nicota-em-botuc/02.jpg",
+        "assets/fotos/garcia-padovan-casa-para-locacao-no-bairro-dona-nicota-em-botuc/03.jpg"
+      ],
       "link": "https://garciaimoveisbotucatu.com.br/imovel/casa-para-locacao-no-bairro-dona-nicota-em-botucatu-sp",
       "portal": "Garcia Padovan",
       "encontrado_em": "2026-12-01"
