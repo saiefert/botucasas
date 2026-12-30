@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T13:22:04-03:00",
+  "atualizado_em": "2026-12-30T19:15:08-03:00",
   "fonte": "Grokbot",
   "cidade": "Botucatu e região - SP",
   "observacao": "Lista atual da busca de aluguel em Botucatu e cidades a até 50 km por estrada (São Manuel ~25 km, Pardinho ~28 km, Itatinga ~37 km, Pratânia ~37 km, Areiópolis ~37 km, Bofete ~44 km). Critérios: até R$ 3.500 (comentar acima de R$ 3.000), 2 quartos + edícula ou 3 quartos, terreno 200 m²+, quintal (leniente), garagem (senão 'confirmar garagem'), 2+ banheiros, térrea preferida, sobrado só com quarto no térreo, chácara residencial ok. Sem a região da Mina. Avaré (~76 km), Lençóis Paulista (~54 km) e Anhembi (~51 km) ficam fora do raio. Fora de Botucatu, o anúncio traz cidade e distância. O link principal é o do site da imobiliária, quando existe.",
@@ -476,6 +476,46 @@
       "encontrado_em": "2026-12-15"
     },
     {
+      "id": "essencial-solucoes-s-CA0405-ESSJ",
+      "titulo": "Casa térrea 3 quartos — Cohab I (bairro mais simples)",
+      "finalidade": "aluguel",
+      "tipo": "Casa térrea",
+      "preco": 1700,
+      "condominio": null,
+      "iptu": null,
+      "bairro": "Cohab I (bairro mais simples)",
+      "cidade": "Botucatu",
+      "lat": -22.882097,
+      "lng": -48.425582,
+      "quartos": 3,
+      "suites": 0,
+      "banheiros": 2,
+      "vagas": 2,
+      "area_m2": 130,
+      "terreno_m2": 200,
+      "quintal": true,
+      "chacara": false,
+      "nova": true,
+      "destaque": false,
+      "reservada": false,
+      "descricao": "NOVA 30/12 ~19h: Essencial CA0405-ESSJ, R$ 1.700/mês. 3 dormitórios (ficha sem suíte), 2 banheiros, 2 vagas, terreno 200 m² (10 x 20 m), 130 m² construídos. A residência tem 3 dormitórios, sala, copa, cozinha, banheiro social, área de serviço, lavanderia e garagem; na frente há um salão comercial com banheiro. Aceita pet. Fotos: casa térrea, portão fechado de metal e trecho de quintal de terra. Co",
+      "nota_grokbot": "Classificação da busca: a confirmar. NOVA 30/12 ~19h: Essencial CA0405-ESSJ, R$ 1.700/mês. 3 dormitórios (ficha sem suíte), 2 banheiros, 2 vagas, terreno 200 m² (10 x 20 m), 130 m² construídos. A residência tem 3 dormitórios, sala, copa, cozinha, banheiro social, área de serviço, lavanderia e garagem; na frente há um salão comercial com banheiro. Aceita pet. Fotos: casa térrea, portão fechado de metal e trecho de quintal de terra. Confirmar se o aluguel inclui o salão comercial e a distribuição dos banheiros (a descrição cita 1 banheiro social na residência e 1 no salão). As fotos mostram uma construção de um só pavimento, sem escada aparente. Há uma plataforma de madeira no pátio lateral.",
+      "tags": [
+        "Térrea"
+      ],
+      "fotos": [
+        "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu39byM5Aw0YDkP0ABI+QjRCJ4ICd2NmWvBuUxLiMn6+C7-vTcsuOkd9i9bXZEmajoYB0VtckHF5cSuNAdyHQDpm3I0Z7pT-VjRvpc6IYU2BU8CgJty1ZyB6QBMKqyW8K-Dm5EqrViXGTFPG7D2AFJLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFMlaEAnhDGGLYc6xu9k4aThqT6OkyAZQY1p72d-Ke5P6qgHfujJSWJs6om2L7xDuYed9qVIkpwF1UkZWpErjOn-6KchXGsMGqz2X0nM320rf4BlwdicBgM+NNcu3D91N++elKCXNWbzRoXIcyvx31x6rpKQIAuPYZSHkAr23bJ9A==.jpg",
+        "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3xJ6uV03hkgj5sEB6SCnzGw-KSu-pLHiHqp443-jb-32ObvAvjkkocw-YjTNkz3sZFSQ-Z2Em4ibLlHege6baKmE3xqiSiGoX7XdrpobndE+gI8zCtK+3uac8Sw6FkK1zm9IPLZkAytbKX7EHN2FrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFMlaEAnhDGGLYc6xu9k4aThqT6OkyAZQY1p72d-Ke5P6qgHfujJSWJs6om2L7xDuYed9qVIkpwF1UkZWpErjOn-6KchXGsMGqz2X0nM320rf4BlwdicBgM+NNcu3D91N++elKCXNWbzRoXIcyvx31x6rpKQIAuPYZSHkAr23bJ9A==.jpg",
+        "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Q78-hZ6hoMo8cFc7qamBWm06meve+AsGLN8prJoovQ9emmDfqb0NEy7P-CK3ePopE-aswiFEdrfN57a0LQQN+cAj1I8geMpHr6XpJpbVp+wh8Q1TF+yAKZfbb3q3sq+jmfFdP1kRatZq75BWBjKMJHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmKoBlAbcHrFKuB++wNHF0KetORiHNQVo-eqa+vbkNP2mSqyjdjnhpaow07P7But3YNj2PklpZzNUc3dLvFXX6b6Q9WfaJ2jK3X8qOHixpe0anxUUZxoR8MRe53P13JWpeACST9qWwVtJP8XqyXMj9aYbWJhvfIhcU195w3-KuSI=.jpg",
+        "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJFzewxoywiwvEDW7W0uzWu1bqE6IenoW3PyZrJ5ezy5d34Q+fp9rxji774D1iv6IRaf+wVEBh0Ps5GVEH0aLuubFt6hhKJgXvqarVNUVNZxiZ3tBNqwlqaQaCIrV4dxSikVej+qSSuVvHJLm1FGrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFMlaEAnhDGGLYc6xu9k4aThqT6OkyAZQY1p72d-Ke5P6qgHfujJSWJs6om2L7xDuYed9qVIkpwF1UkZWpErjOn-6KchXGsMGqz2X0nM320rf4BlwdicBgM+NNcu3D91N++elKCXNWbzRoXIcyvx31x6rpKQIAuPYZSHkAr23bJ9A==.jpg",
+        "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2xN0+hVuDIwtds3ZaeljA6qhdW3yPiYmxuH25jRj+v6jNjkbP-yjaQt1YXzH3uSuIlISIAEKFpUavNTS0DhQY24YU9zgjuwjXjdEb8aXU1XgiE4vQtx4lCXfLai7HsK9Rn+Vvz0jX+CS-zoJ3JMTbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFMlaEAnhDGGLYc6xu9k4aThqT6OkyAZQY1p72d-Ke5P6qgHfujJSWJs6om2L7xDuYed9qVIkpwF1UkZWpErjOn-6KchXGsMGqz2X0nM320rf4BlwdicBgM+NNcu3D91N++elKCXNWbzRoXIcyvx31x6rpKQIAuPYZSHkAr23bJ9A==.jpg"
+      ],
+      "link": "https://www.essencialsolucoes.imb.br/imovel/casa-botucatu-3-quartos-130-m/CA0405-ESSJ",
+      "portal": "Essencial Soluções Imobiliárias",
+      "encontrado_em": "2026-12-30",
+      "aceita_pets": true
+    },
+    {
       "id": "brasouza-124614",
       "titulo": "Casa 3 quartos — Vila Bela Vista (esquina, endereço 'consulte')",
       "finalidade": "aluguel",
@@ -947,7 +987,7 @@
       "terreno_m2": null,
       "quintal": true,
       "chacara": false,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "reservada": false,
       "descricao": "NOVA 30/12 ~13h: RE/MAX Ybytu, R$ 2.200/mês. Ficha: 4 dormitórios (1 suíte), 3 banheiros, 2 vagas, 230 m² de área total. Descrição: 3 quartos sendo 1 suíte, cozinha planejada, área gourmet com churrasqueira e fogão a lenha, amplo quintal, edícula com suíte e varanda. Confirmar se é térrea, se 230 m² são de terreno, se o quintal tem terra/grama, portão fechado, fotos e disponibilidade (anúncio atua",
