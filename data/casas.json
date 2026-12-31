@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:15:08-03:00",
+  "atualizado_em": "2026-12-31T13:23:59-03:00",
   "fonte": "Grokbot",
   "cidade": "Botucatu e região - SP",
   "observacao": "Lista atual da busca de aluguel em Botucatu e cidades a até 50 km por estrada (São Manuel ~25 km, Pardinho ~28 km, Itatinga ~37 km, Pratânia ~37 km, Areiópolis ~37 km, Bofete ~44 km). Critérios: até R$ 3.500 (comentar acima de R$ 3.000), 2 quartos + edícula ou 3 quartos, terreno 200 m²+, quintal (leniente), garagem (senão 'confirmar garagem'), 2+ banheiros, térrea preferida, sobrado só com quarto no térreo, chácara residencial ok. Sem a região da Mina. Avaré (~76 km), Lençóis Paulista (~54 km) e Anhembi (~51 km) ficam fora do raio. Fora de Botucatu, o anúncio traz cidade e distância. O link principal é o do site da imobiliária, quando existe.",
@@ -495,11 +495,11 @@
       "terreno_m2": 200,
       "quintal": true,
       "chacara": false,
-      "nova": true,
+      "nova": false,
       "destaque": false,
       "reservada": false,
       "descricao": "NOVA 30/12 ~19h: Essencial CA0405-ESSJ, R$ 1.700/mês. 3 dormitórios (ficha sem suíte), 2 banheiros, 2 vagas, terreno 200 m² (10 x 20 m), 130 m² construídos. A residência tem 3 dormitórios, sala, copa, cozinha, banheiro social, área de serviço, lavanderia e garagem; na frente há um salão comercial com banheiro. Aceita pet. Fotos: casa térrea, portão fechado de metal e trecho de quintal de terra. Co",
-      "nota_grokbot": "Classificação da busca: a confirmar. NOVA 30/12 ~19h: Essencial CA0405-ESSJ, R$ 1.700/mês. 3 dormitórios (ficha sem suíte), 2 banheiros, 2 vagas, terreno 200 m² (10 x 20 m), 130 m² construídos. A residência tem 3 dormitórios, sala, copa, cozinha, banheiro social, área de serviço, lavanderia e garagem; na frente há um salão comercial com banheiro. Aceita pet. Fotos: casa térrea, portão fechado de metal e trecho de quintal de terra. Confirmar se o aluguel inclui o salão comercial e a distribuição dos banheiros (a descrição cita 1 banheiro social na residência e 1 no salão). As fotos mostram uma construção de um só pavimento, sem escada aparente. Há uma plataforma de madeira no pátio lateral.",
+      "nota_grokbot": "Classificação da busca: a confirmar. NOVA 30/12 ~19h: Essencial CA0405-ESSJ, R$ 1.700/mês. 3 dormitórios (ficha sem suíte), 2 banheiros, 2 vagas, terreno 200 m² (10 x 20 m), 130 m² construídos. A residência tem 3 dormitórios, sala, copa, cozinha, banheiro social, área de serviço, lavanderia e garagem; na frente há um salão comercial com banheiro. Aceita pet. Fotos: casa térrea, portão fechado de metal e trecho de quintal de terra. Confirmar se o aluguel inclui o salão comercial e a distribuição dos banheiros (a descrição cita 1 banheiro social na residência e 1 no salão). As fotos mostram uma construção de um só pavimento, sem escada aparente. Há uma plataforma de madeira no pátio lateral. Também aparece em: https://sp.olx.com.br/regiao-de-bauru-e-marilia/imoveis/casa-com-3-quartos-para-alugar-por-r-1-700-00-mes-cohab-i-botucatu-sp-1564921388",
       "tags": [
         "Térrea"
       ],
